@@ -19,21 +19,26 @@ BandLamp *(working title)* is a clone of the Bandcamp web-app. With Bandcamp bei
 * Embedded media player which streams selected tracks from any album page.
 * Play, pause, skip, skip-back functionality.
 * Allows for scrubbing back and forth through any individual track.
-## 5. Search (1/26/2020, 3 days)
+
+## 5. Search (1/26/2020, 1 day)
 * Dropdown menu linking genre pages with collections of albums from individual genres
 * Receives input as search criteria
 * Returns search results based on Album, artist, and track.
-## 6. Upload/download songs ((1/30/2020, 3 days, CRUD)
+
+## 6. Upload/download songs ((1/30/2020, 2 days, CRUD Cycle)
 * Allows for download of purchased songs can be downloaded.
 * Allows Artist users to upload songs. 
+
 ## 7. Production README (02/01/2020, 0.5 days)
 ## Bonus: Purchase albums
 * Songs can be purchased and added to user's account
 * Purchased are linked and displayed on the user's account page.
-## Bonus: Follows 
+
+## Bonus: Follows ( 1 day)
 * Users can follow artists
 * List of followed artists is displayed on the user's account page
 * List of users following is displayed on artist's page
-33 Bonus: Wishlist
+
+33 Bonus: Wishlist (1 day)
 * Users can add and remove albums they intend to purchase to a wishlist
 * Albums or tracks on the wishlist can be purchased.
