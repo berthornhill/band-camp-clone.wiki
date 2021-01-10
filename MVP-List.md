@@ -15,7 +15,7 @@ BandLamp *(working title)* is a clone of the Bandcamp web-app. Bandcamp being pr
 * The Album page includes option to add albums to a wish-list or purchase the album. Both require logged in status.
 * Album pages also showcases a list of users who own the album. 
 
-##4. Song player ((1/24/2020, 2 days)
+## 4. Song player ((1/24/2020, 2 days)
 * Embedded media player which streams selected tracks from any album page.
 * Play, pause, skip, skip-back functionality.
 * Allows for scrubbing back and forth through any individual track.
