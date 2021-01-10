@@ -1,5 +1,5 @@
 # MVP List
-BandLamp *(working title)* is a clone of the Bandcamp web-app. Bandcamp being primarily a music streaming and music purchasing service,the key components of Bandlamp are artist, label, and category pages which connect users with individual album pages in which albums and songs can be streamed, purchased and subsequently linked and displayed through the user's account. Artist pages present albums as media player albums and songs can be streamed, in addition artist information. User pages display owned 
+BandLamp *(working title)* is a clone of the Bandcamp web-app. With Bandcamp being primarily a music streaming and music purchasing service,the key components of Bandlamp are artist, label, and category pages which serve to connect users with individual album pages. Artist pages serve to connect users with albums artist info. Album pages allow for the users to interact with an artist's content directly via streaming of songs as well as purchase of albums. Purchased music can be downloaded and is also linked and displayed through the user's account page. Additionally, artists can be followed by users and desired albums can be added to the user's wishlist, in lieu of purchase. 
 
 
 ## 1. Hosting on Heroku (1/18/2020)
