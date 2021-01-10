@@ -8,7 +8,7 @@ BandLamp *(working title)* is a clone of the Bandcamp web-app. Bandcamp being pr
 * Users can sign-in.
 * Users must sign in to link music to add music to their wish-list, and follow artists or other users.
 
-## 3. Artist page and Album (1/22/2020, 4 days)
+## 3. Artist page and Album (1/22/2020, 3 days)
 * Lists albums and links to album pages.
 * Album page presents a media player where users can stream selected tracks. 
 * Both pages include the same side bar with information about artist as well as "Follow" button, which can be used when the user is logged in.
