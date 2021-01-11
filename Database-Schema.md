@@ -16,3 +16,13 @@
 * indexed on `username`, `unique: true`
 * indexed on `email`, `unique: true`
 * indexed on `session_token`, `unique: true`
+
+
+## Artist Table
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `artist`      | string    | not null, indexed     |
+| `description` | string    | not null              |
+
+* indexed on `artist`
