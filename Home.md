@@ -1,3 +1,5 @@
 # Welcome to band-camp-clone wiki!
 
 ## [MVP List](https://github.com/berthornhill/band-camp-clone/wiki/MVP-List)
+
+## [Database Schema](https://github.com/berthornhill/band-camp-clone/wiki/Database-Schema)
