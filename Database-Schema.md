@@ -55,13 +55,13 @@
 
 * indexed on `track`
 
-## Purchased
+## Purchased Tracks Table
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `user_id`   | integer   | not null, foreign_key |
 | `track_id`  | integer   | not null, foreign_key |
 
-## follows
+## Follows Table
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `user_id`   | integer   | not null, foreign_key |
