@@ -25,9 +25,9 @@
 | `id`          | integer   | not null, primary key |
 | `artist`      | string    | not null, indexed     |
 | `description` | string    | not null              |
-| `album_art_url`| string | 
+| `album_art_url`| string   |                    |
 | `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null                    |
 
 
 * indexed on `artist`
