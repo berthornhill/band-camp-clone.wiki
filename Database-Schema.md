@@ -8,6 +8,7 @@
 | `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
+| `profile_pic_url` | string    |                           |
 | `artist_id`       | integer   | foreign_key               |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
@@ -24,8 +25,10 @@
 | `id`          | integer   | not null, primary key |
 | `artist`      | string    | not null, indexed     |
 | `description` | string    | not null              |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
+| `album_art_url`| string | 
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
+
 
 * indexed on `artist`
 
@@ -35,9 +38,9 @@
 | `id`        | integer   | not null              |
 | `album`     | string    | not null, indexed     |
 | `artist_id` | integer   | not null, foreign_key |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
-
+| `genre`     | string    | not null              |
+| `created_at`  | datetime  | not null            |
+| `updated_at`  | datetime  | not null            |
 
 * indexed on `album`
 
