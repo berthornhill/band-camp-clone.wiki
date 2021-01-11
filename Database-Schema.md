@@ -49,7 +49,20 @@
 | `artist_id` | integer   | not null, foreign_key |
 | `album_id`  | integer   | not null, foreign_key |
 | `track_url` | string    | not null              |
+| `track_no`  | integer   | not null              |
 | `created_at`      | datetime  | not null        |
 | `updated_at`      | datetime  | not null        |
 
 * indexed on `track`
+
+## Purchased
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `user_id`   | integer   | not null, foreign_key |
+| `track_id`  | integer   | not null, foreign_key |
+
+## follows
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `user_id`   | integer   | not null, foreign_key |
+| `artist_id` | integer   | not null, foreign_key |
