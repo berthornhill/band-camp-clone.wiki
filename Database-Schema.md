@@ -11,4 +11,6 @@
 | created_at        | datetime  | not null                  |
 | updated_at        | datetime  | not null                  |
 
-* indexed on `username`, `email`, `session_token`
+* indexed on `username`, `unique: true`
+* indexed on `email`, `unique: true`
+* indexed on `session_token`, `unique: true`
