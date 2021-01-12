@@ -7,6 +7,8 @@
               id: 1,
                   username: "mus1cL0vr",
                   profile_pic: "picture.url"
+                  artistFllw: [artistId, 234, 34, 234]
+                  ownedAlbums" [albumId, 123, 34, 2, 5]
               }
         },
       artists: {        
@@ -15,6 +17,7 @@
               artist: "Wilco",
               artistPic: 'picture.url'
               artistBlurb: "info about the artist"
+              fanFllw: [userId, 243,23,5,7,89]
           }
         },
       albums: {
@@ -24,7 +27,8 @@
               artwork: 'albumart.url',
               blurb: 'info about the album.' 
               price: 9.99,
-              release: 20200101 // Date
+              release: 20200101 // Datetime
+              albumOwners: [userId, 23,423,34,8,9,3,6]
           }
       },
       tracks: {
@@ -37,8 +41,19 @@
               genere: "rock"
           }
       },
+        purchasedTracks: {
+            1: {
+                userId: 1,
+                trackId: 2342
+            }
+        }
+          followsTable: {
+            23: {
+                artistId: 23
+                userId: 1,
+            }
+        }
         
-      },
     },
     ui: {
       modal: login/logout,
