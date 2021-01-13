@@ -5,3 +5,5 @@
 ## [Database Schema](https://github.com/berthornhill/band-camp-clone/wiki/Database-Schema)
 
 ## [Sample State](https://github.com/berthornhill/band-camp-clone/wiki/Sample-State)
+
+## [Backend Routes](https://github.com/berthornhill/band-camp-clone/wiki/Backend-Routes)
