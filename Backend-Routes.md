@@ -3,20 +3,31 @@
 * `GET /` `StaticPagesController#root`
 ## API Endpoints
 ### `users`
-* `GET /api/users`
-* `POST`
+* `GET /api/users` - returns users owned albums, follows
+* `POST /api/users` - for sign up
 
 ### `session`
-* `POST`
-* `DELETE`
+* `POST` - user log-in
+* `DELETE` - user log-out
 
 ### `artists`
+* `GET /api/artist` - returns artist bio, artist id, albums
 
 ### `albums`
+* `GET /api/albums` - returns album info, song info, users who own album
 
 ### `follows`
+* `GET /api/user/follows` - returns bands followed by specific user
+* `GET /api/artist/follows/:id` - returns all followers of specific artist
+* `PATCH /api/follows/:id` - adds user to artist's follow list,`
+* `DELETE /api/follows/:id`- removes user from band's follow list
 
 ### `songs`
+* `GET /api/albums/songs - returns song info, album info, artist info
 
-### Purchase
+
+### Purchases
+* `GET /api/users/purchases` - returns users collection of purchased albums
+* `GET /api/purchases/:id` - add album to users collection 
+
 
