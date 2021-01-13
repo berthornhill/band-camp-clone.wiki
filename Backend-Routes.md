@@ -23,7 +23,7 @@
 * `DELETE /api/follows/:id`- removes user from band's follow list
 
 ### `songs`
-* `GET /api/albums/songs - returns song info, album info, artist info
+* `GET /api/albums/songs` - returns song info, album info, artist info
 
 
 ### Purchases
