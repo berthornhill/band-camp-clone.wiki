@@ -5,16 +5,20 @@
 - `/login`
   * `SessionForm`
 - `/signup`
--- `SessionForm`
+  * `SessionForm`
 - `/search`
--- `SearchBanner`
+  * `SearchBanner`
 - `/artist`
--- `ArtistBanner`
--- 'ArtistSideBanner
--- `AlbumIndex`
+  * `ArtistBanner`
+  * 'ArtistSideBanner
+  * `AlbumIndex`
 - `/artist/album`
--- `MusicPlayer`
--- `Followers`
--- ``
-** `
+  * `MusicPlayer`
+  * `Followers`
+  * 'PurchaseMusic`
+- `/users`
+  * `UserBanner`
+  * `OwnedAlbums`
+  *
+
 
