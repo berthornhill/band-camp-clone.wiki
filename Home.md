@@ -7,3 +7,4 @@
 ## [Sample State](https://github.com/berthornhill/band-camp-clone/wiki/Sample-State)
 
 ## [Backend Routes](https://github.com/berthornhill/band-camp-clone/wiki/Backend-Routes)
+## [Frontend Routes](https://github.com/berthornhill/band-camp-clone/wiki/Frontend-Routes)
