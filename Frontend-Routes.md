@@ -1,9 +1,9 @@
 ## Frontend Routes
 
 - `/`
--- `Splash`
+  * `Splash`
 - `/login`
--- `SessionForm`
+  * `SessionForm`
 - `/signup`
 -- `SessionForm`
 - `/search`
