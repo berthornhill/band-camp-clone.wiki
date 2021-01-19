@@ -26,11 +26,13 @@
 | `description` | string    | not null              |
 | `location` | string| not null|
 |`bio`| string | not null|
+| `user_id` | integer| not null,foreign_key indexed | 
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null                    |
 
 
 * indexed on `artist`
+* indexed on `user_id`
 
 ## `albums` table
 | column name | data type | details               |
