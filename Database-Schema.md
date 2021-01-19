@@ -33,19 +33,23 @@
 
 * indexed on `artist`
 
-## Albums Table
+## `albums` table
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null              |
 | `album`     | string    | not null, indexed     |
-| `artist_id` | integer   | not null, foreign_key |
-| `genre`     | string    | not null              |
+| `artist_id` | integer   | not null, foreign_key, indexed |
+| `genre_id`     | integer    | foreign_key, not null, indexed     |
+| `album_blurb` | string|  | 
 | `created_at`  | datetime  | not null            |
 | `updated_at`  | datetime  | not null            |
 
-* indexed on `album`
 
-## Tracks Table
+* indexed on `album`
+* indexed on `artist_id`
+* indexed on `genre_id`
+
+## `tracks` table
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null              |
@@ -56,21 +60,36 @@
 | `updated_at`      | datetime  | not null        |
 
 * indexed on `track`
+* indexed on `artist_id`
 
-## Purchased Tracks Table
+## `purchased_tracks` table
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null              |
-| `user_id`   | integer   | not null, foreign_key |
-| `track_id`  | integer   | not null, foreign_key |
+| `user_id`   | integer   | not null, foreign_key, indexed |
+| `track_id`  | integer   | not null, foreign_key, indexed |
 | `created_at`      | datetime  | not null        |
 | `updated_at`      | datetime  | not null        |
+* indexed on `track_is`
+* indexed on `user_id`
 
-## Follows Table
+## `follows` table
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null              |
-| `user_id`   | integer   | not null, foreign_key |
-| `artist_id` | integer   | not null, foreign_key |
+| `user_id`   | integer   | not null, foreign_key, indexed |
+| `artist_id` | integer   | not null, foreign_key, indexed |
 | `created_at`      | datetime  | not null        |
 | `updated_at`      | datetime  | not null        |
+* indexed on `user_id`
+* indexed on `artist_id`
+
+## `genres` table
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | not null              |
+| `genre`  | string  | not null, unique |
+| `created_at`      | datetime  | not null        |
+| `updated_at`      | datetime  | not null        |
+
+
