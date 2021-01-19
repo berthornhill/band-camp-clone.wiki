@@ -1,11 +1,13 @@
 # MVP List
-BandLamp *(working title)* is a clone of the Bandcamp web-app. With Bandcamp being primarily a music streaming and music purchasing service,the key components of Bandlamp are artist, label, and category pages which serve to connect users with individual album pages. Artist pages serve to connect users with albums artist info. Album pages allow for the users to interact with an artist's content directly via streaming of songs as well as purchase of albums. Purchased music can be downloaded and is also linked and displayed through the user's account page. Additionally, artists can be followed by users and desired albums can be added to the user's wishlist, in lieu of purchase. 
+Bandlamp *(working title)* is a clone of the Bandcamp web-app. With Bandcamp being primarily a music streaming and music purchasing service,the key components of Bandlamp are artist, label, and category pages which serve to connect users with individual album pages. Artist pages serve to connect users with albums artist info. Album pages allow for the users to interact with an artist's content directly via streaming of songs as well as purchase of albums. Purchased music can be downloaded and is also linked and displayed through the user's account page. Additionally, artists can be followed by users and desired albums can be added to the user's wish-list, in lieu of purchase. 
 
 
 ## 1. Hosting on Heroku (1/18/2020)
 ## 2. New account creation, login, and guest/demo login (1/20/2020, 2 days)
-* Users can sign-up as fans or artists.
+* Users can sign-up.
 * Users can sign-in.
+* Users can sign-out
+* Users not signed in can view pages, listen tracks but cannot interact with the content through follow, wish-list, purchase
 * Users must sign in to link music to add music to their wish-list, and follow artists or other users.
 
 ## 3. Artist page and Album (1/22/2020, 3 days)
@@ -27,7 +29,7 @@ BandLamp *(working title)* is a clone of the Bandcamp web-app. With Bandcamp bei
 
 ## 6. Upload/download songs ((1/30/2020, 2 days, CRUD Cycle)
 * Allows for download of purchased songs can be downloaded.
-* Allows Artist users to upload songs. 
+* Allows users to upload songs. 
 
 ## 7. Production README (02/01/2020, 0.5 days)
 ## Bonus: Purchase albums
