@@ -8,7 +8,6 @@
 | `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
-| `artist_id`       | integer   | foreign_key, indexed       |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -16,7 +15,7 @@
 * indexed on `username`, `unique: true`
 * indexed on `email`, `unique: true`
 * indexed on `session_token`, `unique: true`
-* indexed on `artist_id`
+
 
 
 ## `artists` table
@@ -37,10 +36,10 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null              |
-| `album`     | string    | not null, indexed     |
+| `album_name`     | string    | not null, indexed     |
 | `artist_id` | integer   | not null, foreign_key, indexed |
 | `genre_id`     | integer    | foreign_key, not null, indexed     |
-| `album_blurb` | string|  | 
+| `description` | string|  | 
 | `created_at`  | datetime  | not null            |
 | `updated_at`  | datetime  | not null            |
 
@@ -53,14 +52,14 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null              |
-| `track`     | string    | not null, indexed     |
+| `title`     | string    | not null, indexed     |
 | `album_id`  | integer   | not null, foreign_key |
 | `track_no`  | integer   | not null              |
 | `created_at`      | datetime  | not null        |
 | `updated_at`      | datetime  | not null        |
 
-* indexed on `track`
-* indexed on `artist_id`
+* indexed on `title`
+* indexed on `album_id`
 
 ## `purchased_tracks` table
 | column name | data type | details               |
@@ -70,6 +69,7 @@
 | `track_id`  | integer   | not null, foreign_key, indexed |
 | `created_at`      | datetime  | not null        |
 | `updated_at`      | datetime  | not null        |
+
 * indexed on `track_is`
 * indexed on `user_id`
 
@@ -81,6 +81,7 @@
 | `artist_id` | integer   | not null, foreign_key, indexed |
 | `created_at`      | datetime  | not null        |
 | `updated_at`      | datetime  | not null        |
+
 * indexed on `user_id`
 * indexed on `artist_id`
 
