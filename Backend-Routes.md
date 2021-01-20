@@ -3,18 +3,18 @@
 * `GET /` `StaticPagesController#root`
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns users owned albums, follows
+* `GET /api/users/show` - returns users owned albums, follows
 * `POST /api/users` - for sign up
 
 ### `session`
-* `POST` - user log-in
-* `DELETE` - user log-out
+* `POST /api/session/` - user login
+* `DELETE /api/session/` - user logout
 
 ### `artists`
-* `GET /api/artist` - returns artist bio, artist id, albums
+* `GET /api/artist/show` - returns artist bio, artist id, albums
 
 ### `albums`
-* `GET /api/albums` - returns album info, song info, users who own album
+* `GET /api/albums/show` - returns album info, song info, users who own album
 
 ### `follows`
 * `GET /api/user/follows` - returns bands followed by specific user
