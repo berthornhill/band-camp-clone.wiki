@@ -19,11 +19,12 @@
 ### `follows`
 * `GET /api/user/follows` - returns bands followed by specific user
 * `GET /api/artist/follows/:id` - returns all followers of specific artist
-* `PATCH /api/follows/:id` - adds user to artist's follow list,`
+* `POST /api/follows/` - adds user to artist's follow list and artist to user's follow list`
 * `DELETE /api/follows/:id`- removes user from band's follow list
 
-### `songs`
-* `GET /api/albums/songs` - returns song info, album info, artist info
+### `tracks`
+* `GET /api/albums/tracks/` - returns index of all songs on single album
+* `GET /api/albums/tracks/:id` - returns song info, album info, artist info
 
 
 ### Purchases
