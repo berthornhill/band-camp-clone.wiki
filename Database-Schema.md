@@ -23,7 +23,7 @@
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `artist`      | string    | not null, indexed     |
-| `description` | string    | not null              |
+| `bio` | string    | not null              |
 | `location` | string| not null|
 |`bio`| string | not null|
 | `user_id` | integer| not null,foreign_key indexed | 
