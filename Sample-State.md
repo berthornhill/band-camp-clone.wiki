@@ -7,28 +7,33 @@
               id: 1,
                   username: "mus1cL0vr",
                   profile_pic: "picture.url"
-                  artistFllw: [artistId, 234, 34, 234]
+                  artistFollow: [artistId, 234, 34, 234]
                   ownedAlbums" [albumId, 123, 34, 2, 5]
               }
         },
       artists: {        
           1: {
               id: 1,
+              userId: 74,
               artist: "Wilco",
               artistPic: 'picture.url'
-              artistBlurb: "info about the artist"
-              fanFllw: [userId, 243,23,5,7,89]
+              bio: "info about the artist"
+              fanFollow: [userId, 243,23,5,7,89], // 
+              location: "La",
+             
           }
         },
       albums: {
           id: {
               id: 1,
-              title: "Yankee Hotel Foxtrot",
+              artistId: 1,
+              albumName: "Yankee Hotel Foxtrot",
               artwork: 'albumart.url',
-              blurb: 'info about the album.' 
+              description: 'info about the album.' 
               price: 9.99,
-              release: 20200101 // Datetime
-              albumOwners: [userId, 23,423,34,8,9,3,6]
+              release: 20200101 // Datetime,
+              albumOwners: [userId, 23,423,34,8,9,3,6],
+              genreId: [array of ids?] // unsure how to 
           }
       },
       tracks: {
@@ -38,7 +43,8 @@
               songTitle: "Wonderwall",
               trackNumber: 3,
               trackLength: //time in minutes,
-              genere: "rock"
+              trackUrl: "hostedMusic.com"
+    
           }
       },
         purchasedTracks: {
