@@ -8,6 +8,9 @@
 | `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
+| `artist`      | string    | not null, indexed     |
+| `bio` | string    | allow null               |
+| `location` | string| allow null
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -17,29 +20,13 @@
 * indexed on `session_token`, `unique: true`
 
 
-
-## `artists` table
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `artist`      | string    | not null, indexed     |
-| `bio` | string    | not null              |
-| `location` | string| not null|
-| `user_id` | integer| not null,foreign_key indexed | 
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null                    |
-
-
-* indexed on `artist`
-* indexed on `user_id`
-
 ## `albums` table
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null              |
 | `album_name`     | string    | not null, indexed     |
 | `artist_id` | integer   | not null, foreign_key, indexed |
-| `genre_id`     | integer    | foreign_key, not null, indexed     |
+| `genre_id`     | integer    | foreign_key, not null, indexed     | //implementing later?
 | `description` | string|  | 
 | `created_at`  | datetime  | not null            |
 | `updated_at`  | datetime  | not null            |
