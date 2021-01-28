@@ -18,7 +18,7 @@
               artist: "Wilco",
               artistPic: 'picture.url'
               bio: "info about the artist"
-              fanFollow: [userId, 243,23,5,7,89], // 
+              albums: [(albumIds), 243,23,5,7,89], // 
               location: "La",
              
           }
